@@ -3,9 +3,8 @@ Testing whether inter-session NREM sleep predicts hippocampal population-vector 
 
 **Saad Yusuf**  
 *Department of Computer Science, Jamia Millia Islamia, New Delhi, India*  
-Correspondence: `syed.saad7527@gmail.com` | ORCID: `0009-0000-2333-0078`
-
-*Preprint — not yet peer reviewed.*
+Correspondence: `syed.saad7527@gmail.com` | ORCID: `0009-0000-2333-0078`  
+*Preprint (SSRN): [papers.ssrn.com/sol3/papers.cfm?abstract_id=7776098](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7776098) | DOI: [`10.2139/ssrn.7776098`](https://doi.org/10.2139/ssrn.7776098) | Status: Under Review*
 
 ---
 
@@ -33,7 +32,7 @@ This paper reports what we found: a real, working, cross-validated analysis pipe
 
 ### 2.1 Datasets and inclusion criteria
 
-We required candidate datasets to provide, verified at the level of the raw data files rather than the dataset description: (a) chronic extracellular hippocampal recordings from the same subject across ≥5 recording days; (b) a spike-sorted units table; (c) continuous position tracking; (d) either pre-scored NREM/REM/wake sleep states or sufficient LFP/EMG to score them; (e) real, verifiable recording timestamps (not placeholder or inferred dates); and (f) a behavioral paradigm involving repeated exploration of a nominally constant, familiar environment. Two DANDI Archive dandisets satisfied all criteria and are used for the primary analyses below:
+We required candidate datasets to provide, verified at the level of the raw data files rather than the dataset description: (a) chronic extracellular hippocampal recordings from the same subject across ≥5 recording days; (b) a spike-sorted units table; (c) continuous position tracking; (d) either pre-scored NREM/REM/wake sleep states or sufficient LFP/EMG to score them; (e) real, verifiable recording timestamps (not placeholder or inferred dates); and (f) a behavioral paradigm involving repeated exploration of a nominally constant, familiar environment. All datasets analyzed in this study are openly archived non-human rodent (rat and mouse) recordings released under CC-BY-4.0 licenses with institutional animal ethics approvals in place (see Ethics and Animal Welfare Statement). Two DANDI Archive dandisets satisfied all criteria and are used for the primary analyses below:
 
 - **DANDI:000213** (Tingley et al., Buzsáki Laboratory), rat, silicon-probe recordings from dorsal CA1 and lateral septum, with an explicit `before trials` / `during trials` / `after trials` epoch structure recorded every day (i.e., sleep/rest recorded on both sides of each day's behavioral session) and a dedicated sleep-state interval table (Awake / Non-REM / REM).
 - **DANDI:001695** (Gonzalez et al.), mouse, high-density Neuropixels/SiNAPS recordings from CA1 (and, in other sessions not used here, DG/CA2/CA3/retrosplenial cortex), with a `cell_type`-annotated units table (Pyramidal Cell / Narrow Interneuron / Wide Interneuron) and a sleep-state interval table (NREM / REM / WAKE / Ripple).
@@ -197,6 +196,10 @@ S. Yusuf conceived the research question, designed the data selection and qualit
 ## 8. Competing Interests
 
 The author declares no competing interests.
+
+## Ethics and Animal Welfare Statement
+
+This study involved no human participants; consequently, human Institutional Review Board (IRB) approval, participant recruitment, and informed consent were not applicable. All analyzed neural and behavioral data were obtained from unrestricted, publicly archived rodent (rat and mouse) electrophysiological datasets on the DANDI Archive under CC-BY-4.0 licenses: DANDI:000213 (Tingley & Buzsáki, 2018), DANDI:001695 (Gonzalez & Voroslakos), and descriptive reference dataset DANDI:000061 (Girardeau, Inema, & Buzsáki, 2017). Original animal experiments in these datasets were approved by the Institutional Animal Care and Use Committee (IACUC) at New York University Langone Medical Center / NYU Grossman School of Medicine in accordance with National Institutes of Health guidelines prior to public archival. No new animal experiments were performed by the author, and secondary computational analysis of openly available archival datasets is exempt from separate institutional ethics review at Jamia Millia Islamia.
 
 ## 9. Acknowledgments
 

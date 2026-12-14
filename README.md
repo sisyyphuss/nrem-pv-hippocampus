@@ -4,14 +4,19 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Data: DANDI 000213](https://img.shields.io/badge/DANDI-000213-green.svg)](https://dandiarchive.org/dandiset/000213)
 [![Data: DANDI 001695](https://img.shields.io/badge/DANDI-001695-green.svg)](https://dandiarchive.org/dandiset/001695)
+[![Preprint: SSRN 7776098](https://img.shields.io/badge/Preprint-SSRN%207776098-blue.svg)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7776098)
+[![DOI](https://img.shields.io/badge/DOI-10.2139%2Fssrn.7776098-informational.svg)](https://doi.org/10.2139/ssrn.7776098)
+[![Status: Under Review](https://img.shields.io/badge/Status-Under%20Review-orange.svg)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7776098)
 
 This repository provides the computational analysis pipeline, executed Jupyter notebook, and curated statistical tables for the study:
 
-> **Testing Whether Inter-Session NREM Sleep Predicts Hippocampal Population-Vector Decorrelation: An Open, Multi-Dataset Replication Attempt**  
+> **Testing Whether Inter-Session NREM Sleep Predicts Hippocampal Population-Vector Decorrelation: An Open, Multi-Dataset, Multi-Species Replication Attempt**  
 > **Saad Yusuf**  
 > *Department of Computer Science, Jamia Millia Islamia, New Delhi, India*  
 > Correspondence: `syed.saad7527@gmail.com` | ORCID: `0009-0000-2333-0078`  
-> Preprint available in [`preprint/`](preprint/nrem_sleep_pv_decorrelation_manuscript.md).
+> **Status:** *Under Review* (submitted to a peer-reviewed scientific journal)  
+> **Preprint (SSRN):** [https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7776098](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7776098) | **DOI:** [`10.2139/ssrn.7776098`](https://doi.org/10.2139/ssrn.7776098)  
+> **Local Preprint:** [`preprint/nrem_sleep_pv_decorrelation_manuscript.pdf`](preprint/nrem_sleep_pv_decorrelation_manuscript.pdf) | [`Markdown`](preprint/nrem_sleep_pv_decorrelation_manuscript.md)
 
 ---
 
@@ -52,7 +57,8 @@ nrem-pv-hippocampus/
 ├── results/                              # Figures and precomputed summary tables
 │   ├── figures/                          # Publication-ready figures (Figures 01–17)
 │   └── tables/                           # CSV session-pair tables and probe inspection logs
-├── preprint/                             # Manuscript writeup
+├── preprint/                             # Manuscript writeup (PDF & Markdown)
+│   ├── nrem_sleep_pv_decorrelation_manuscript.pdf
 │   └── nrem_sleep_pv_decorrelation_manuscript.md
 ├── requirements.txt                      # Python library dependencies
 ├── LICENSE                               # MIT License
@@ -113,11 +119,13 @@ If you use this pipeline or data tables in your research, please cite:
 
 ```bibtex
 @article{yusuf2026nrem,
-  title={Testing Whether Inter-Session NREM Sleep Predicts Hippocampal Population-Vector Decorrelation: An Open, Multi-Dataset Replication Attempt},
+  title={Testing Whether Inter-Session NREM Sleep Predicts Hippocampal Population-Vector Decorrelation: An Open, Multi-Dataset, Multi-Species Replication Attempt},
   author={Yusuf, Saad},
-  journal={bioRxiv},
+  journal={SSRN Electronic Journal},
   year={2026},
-  note={Preprint}
+  doi={10.2139/ssrn.7776098},
+  url={https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7776098},
+  note={Preprint; under peer review}
 }
 ```
 
